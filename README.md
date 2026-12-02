@@ -1,2 +1,2 @@
-# ESP32-Reinciden
+# ESP32_Reinciden
 Proyecto de ESP32
